@@ -1,0 +1,43 @@
+{
+  "model_architecture": "(64, 32)",
+  "feature_cols": [
+    "lag_1",
+    "frp_lag_1",
+    "lag_2",
+    "frp_lag_2",
+    "lag_3",
+    "frp_lag_3",
+    "lag_7",
+    "frp_lag_7",
+    "lag_14",
+    "frp_lag_14",
+    "roll_mean_7",
+    "roll_max_7",
+    "roll_mean_30",
+    "frp_roll_mean_7",
+    "high_conf_lag_1",
+    "month",
+    "dayofyear",
+    "sin_doy",
+    "cos_doy"
+  ],
+  "target": "hotspots_snpp",
+  "train_period": [
+    "2012-02-19",
+    "2023-12-31"
+  ],
+  "test_period": [
+    "2024-01-01",
+    "2026-11-15"
+  ],
+  "n_train": 4334,
+  "n_test": 1050,
+  "metrics_test": {
+    "MAE": 68.48,
+    "RMSE": 199.05,
+    "R2": 0.6915,
+    "n_iter": 164
+  },
+  "sklearn_version": "1.10.0",
+  "random_state": 42
+}
